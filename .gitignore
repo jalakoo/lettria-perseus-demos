@@ -1,0 +1,14 @@
+# Environment
+.env
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Sample output
+*/output/
+
+# OS
+.DS_Store

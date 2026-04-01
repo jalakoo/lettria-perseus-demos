@@ -1,0 +1,2 @@
+perseus-client[all]==1.0.0rc9
+python-dotenv>=1.0.0

@@ -1,0 +1,73 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <http://example.com/ontology/> .
+
+# Classes
+ex:Person a owl:Class ;
+    rdfs:label "Person" ;
+    rdfs:comment "A human being" .
+
+ex:Organization a owl:Class ;
+    rdfs:label "Organization" ;
+    rdfs:comment "An organized group of people with a particular purpose" .
+
+ex:Location a owl:Class ;
+    rdfs:label "Location" ;
+    rdfs:comment "A geographic place" .
+
+ex:Award a owl:Class ;
+    rdfs:label "Award" ;
+    rdfs:comment "A prize or honor given for achievement" .
+
+ex:ScientificField a owl:Class ;
+    rdfs:label "Scientific Field" ;
+    rdfs:comment "A branch of science" .
+
+# Object Properties
+ex:bornIn a owl:ObjectProperty ;
+    rdfs:label "born in" ;
+    rdfs:domain ex:Person ;
+    rdfs:range ex:Location .
+
+ex:workedAt a owl:ObjectProperty ;
+    rdfs:label "worked at" ;
+    rdfs:domain ex:Person ;
+    rdfs:range ex:Organization .
+
+ex:wonAward a owl:ObjectProperty ;
+    rdfs:label "won award" ;
+    rdfs:domain ex:Person ;
+    rdfs:range ex:Award .
+
+ex:locatedIn a owl:ObjectProperty ;
+    rdfs:label "located in" ;
+    rdfs:domain ex:Organization ;
+    rdfs:range ex:Location .
+
+ex:researchedField a owl:ObjectProperty ;
+    rdfs:label "researched field" ;
+    rdfs:domain ex:Person ;
+    rdfs:range ex:ScientificField .
+
+ex:collaboratedWith a owl:ObjectProperty ;
+    rdfs:label "collaborated with" ;
+    rdfs:domain ex:Person ;
+    rdfs:range ex:Person .
+
+# Data Properties
+ex:birthYear a owl:DatatypeProperty ;
+    rdfs:label "birth year" ;
+    rdfs:domain ex:Person ;
+    rdfs:range xsd:integer .
+
+ex:nationality a owl:DatatypeProperty ;
+    rdfs:label "nationality" ;
+    rdfs:domain ex:Person ;
+    rdfs:range xsd:string .
+
+ex:awardYear a owl:DatatypeProperty ;
+    rdfs:label "award year" ;
+    rdfs:domain ex:Award ;
+    rdfs:range xsd:integer .
